@@ -11,4 +11,3 @@ Official website for *Royal Computers* (Jailhata, Daltonganj, Jharkhand), owned 
 - *Primary Phone / WhatsApp:* +91 87894 47175
 - *Secondary Phone:* +91 94317 89654
 - *Location:* Jailhata, Daltonganj, Jharkhand
--
